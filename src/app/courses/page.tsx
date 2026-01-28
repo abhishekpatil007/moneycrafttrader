@@ -19,8 +19,8 @@ export default function Courses() {
     rating: 4.9,
     level: "All Levels",
     features: [
-      "Exclusive Magical Formula Access",
-      "Intelligent Stock Scanner Tool",
+      "Structured Trading Framework Access",
+      "Market Analysis Tools",
       "In-Person (Offline) Coaching at Our Pune Center",
       "Live Online Classes (Join from Anywhere)",
       "Dedicated Doubt-Solving Sessions (Live & Recorded)",
@@ -39,21 +39,21 @@ export default function Courses() {
       },
       {
         title: "Trading Setups",
-        duration: "3 weeks", 
+        duration: "3 weeks",
         topics: ["Entry & Exit Strategies", "Risk-Reward Ratios", "Position Sizing", "Trade Management", "Setup Validation"],
         description: "Learn proven trading setups with precise entry, exit, and risk management rules for consistent profitability"
       },
       {
-        title: "FII Data and Momentum Prediction",
+        title: "FII Data and Momentum Analysis",
         duration: "3 weeks",
         topics: ["Foreign Institutional Investor Analysis", "Market Momentum Indicators", "Sector Rotation", "Index Futures Impact", "Institutional Flow Analysis"],
-        description: "Understand how FII movements drive market momentum and predict major market moves using institutional data"
+        description: "Understand how FII movements drive market momentum and analyze major market moves using institutional data"
       },
       {
         title: "Volume Theory",
         duration: "3 weeks",
         topics: ["Volume Price Analysis", "Volume Patterns", "Accumulation & Distribution", "Volume Breakouts", "Smart Money Flow"],
-        description: "Decode volume patterns to identify smart money movements and confirm price action signals for high-accuracy trades"
+        description: "Decode volume patterns to identify smart money movements and confirm price action setups for high-probability opportunities"
       }
     ],
     highlights: [
@@ -74,7 +74,7 @@ export default function Courses() {
       },
       {
         title: "Exclusive Tools Access",
-        description: "Get access to revolutionary tools that exist nowhere else in the trading world",
+        description: "Get access to analytical tools that exist nowhere else in the trading world",
         icon: Crown,
         color: "from-yellow-500 to-orange-500"
       },
@@ -95,7 +95,7 @@ export default function Courses() {
       {
         name: "Rahul Sharma",
         role: "Former Bank Employee",
-        content: "The Magical Formula changed my life. I'm now earning more from trading than my salary!",
+        content: "The Trading Framework changed my life. I'm now earning more from trading than my salary!",
         profit: "+₹2.5L/month",
         rating: 5
       },
@@ -109,7 +109,7 @@ export default function Courses() {
       {
         name: "Amit Kumar",
         role: "Software Engineer",
-        content: "The Stock Scanner is incredible. I can predict breakouts before they happen!",
+        content: "The Stock Scanner is incredible. I can identify breakouts before they happen!",
         profit: "+₹3.2L/month",
         rating: 5
       }
@@ -138,11 +138,11 @@ export default function Courses() {
             <span className="text-yellow-400 font-semibold text-sm uppercase tracking-wider">Exclusive Program</span>
             <Crown className="w-8 h-8 text-yellow-400" />
           </div>
-          
+
           <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold mb-4 px-4 sm:px-0">
             Complete <span className="gradient-text">Trading Mastery</span>
           </h1>
-          
+
           {/* Sparkles Effect */}
           <div className="relative w-full h-20 flex items-center justify-center mb-6">
             <SparklesCore
@@ -156,9 +156,9 @@ export default function Courses() {
             {/* Gradient overlay for better text readability */}
             <div className="absolute inset-0 w-full h-full bg-black [mask-image:radial-gradient(250px_150px_at_top,transparent_20%,white)]"></div>
           </div>
-          
+
           <p className="text-lg sm:text-xl text-gray-400 max-w-3xl mx-auto mb-8 px-4 sm:px-0 leading-relaxed">
-            The ultimate 3-month program featuring both online and offline classes, exclusive access to our revolutionary tools, 
+            The ultimate 3-month program featuring both online and offline classes, exclusive access to our revolutionary tools,
             and everything you need to become a successful trader.
           </p>
 
@@ -169,11 +169,11 @@ export default function Courses() {
               <div className="text-xs md:text-sm text-gray-400">Students</div>
             </div>
             <div className="text-center p-3 md:p-4 glass-effect rounded-xl">
-              <div className="text-lg md:text-2xl font-bold gradient-text mb-1">95%</div>
-              <div className="text-xs md:text-sm text-gray-400">Success Rate</div>
+              <div className="text-lg md:text-2xl font-bold gradient-text mb-1">91%</div>
+              <div className="text-xs md:text-sm text-gray-400">Course Completion</div>
             </div>
             <div className="text-center p-3 md:p-4 glass-effect rounded-xl">
-              <div className="text-lg md:text-2xl font-bold gradient-text mb-1">98%</div>
+              <div className="text-lg md:text-2xl font-bold gradient-text mb-1">92%</div>
               <div className="text-xs md:text-sm text-gray-400">Student Satisfaction</div>
             </div>
             <div className="text-center p-3 md:p-4 glass-effect rounded-xl">
@@ -196,7 +196,7 @@ export default function Courses() {
               <svg viewBox="0 0 100 100" className="w-full h-full">
                 <defs>
                   <pattern id="course-grid" width="10" height="10" patternUnits="userSpaceOnUse">
-                    <path d="M 10 0 L 0 0 0 10" fill="none" stroke="currentColor" strokeWidth="0.5"/>
+                    <path d="M 10 0 L 0 0 0 10" fill="none" stroke="currentColor" strokeWidth="0.5" />
                   </pattern>
                 </defs>
                 <rect width="100" height="100" fill="url(#course-grid)" />
@@ -217,7 +217,7 @@ export default function Courses() {
                     <p className="text-yellow-400 font-semibold text-sm sm:text-base">{course.subtitle}</p>
                   </div>
                 </div>
-                
+
                 <p className="text-gray-400 text-base sm:text-lg leading-relaxed mb-6">
                   {course.description}
                 </p>
@@ -244,18 +244,18 @@ export default function Courses() {
 
                 {/* Price */}
                 <div className="bg-gradient-to-r from-yellow-500/10 to-orange-500/10 border border-yellow-500/20 rounded-lg p-6 mb-6">
-                                  <div className="flex items-center justify-between mb-2">
-                  <div>
-                    <span className="text-4xl font-bold text-white">₹61,530</span>
-                    <span className="text-sm text-gray-400 ml-1">+ GST</span>
-                    <span className="text-gray-400 line-through ml-2 text-lg">₹120,000</span>
-                    <span className="text-sm text-gray-400 ml-1"></span>
-                  </div>
-                 {/*    <span className="text-green-400 text-xl font-bold bg-green-500/10 px-3 py-1 rounded-full">50% OFF</span> */}
+                  <div className="flex items-center justify-between mb-2">
+                    <div>
+                      <span className="text-4xl font-bold text-white">₹61,530</span>
+                      <span className="text-sm text-gray-400 ml-1">+ GST</span>
+                      <span className="text-gray-400 line-through ml-2 text-lg">₹120,000</span>
+                      <span className="text-sm text-gray-400 ml-1"></span>
+                    </div>
+                    {/*    <span className="text-green-400 text-xl font-bold bg-green-500/10 px-3 py-1 rounded-full">50% OFF</span> */}
                   </div>
                   <p className="text-yellow-400 text-sm">Limited Time Offer</p>
                   <div className="flex items-center space-x-2 mt-2">
-                   {/*  <Gift className="w-4 h-4 text-green-400" /> */}
+                    {/*  <Gift className="w-4 h-4 text-green-400" /> */}
 
                   </div>
                 </div>
@@ -285,7 +285,7 @@ export default function Courses() {
                   Enroll Now
                 </StockButton>
               </div>
-              
+
               <AnimatedButton className="w-full flex items-center justify-center space-x-2 bg-transparent">
                 <Play className="w-4 h-4" />
                 <span>Watch Course Preview</span>
@@ -304,7 +304,7 @@ export default function Courses() {
           <h2 className="text-3xl font-bold text-center mb-12">
             Why Choose This <span className="gradient-text">Program</span>
           </h2>
-          
+
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             {course.benefits.map((benefit, index) => (
               <motion.div
@@ -338,7 +338,7 @@ export default function Courses() {
           <h2 className="text-3xl font-bold text-center mb-12">
             Course <span className="gradient-text">Highlights</span>
           </h2>
-          
+
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {course.highlights.map((highlight, index) => (
               <motion.div
@@ -368,7 +368,7 @@ export default function Courses() {
           <h2 className="text-3xl font-bold text-center mb-12">
             Course <span className="gradient-text">Modules</span>
           </h2>
-          
+
           <div className="space-y-8">
             {course.modules.map((module, index) => (
               <motion.div
@@ -390,7 +390,7 @@ export default function Courses() {
                     </div>
                   </div>
                 </div>
-                
+
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                   {module.topics.map((topic, topicIndex) => (
                     <div key={topicIndex} className="flex items-center space-x-3 p-3 bg-black/20 rounded-lg">
@@ -418,7 +418,7 @@ export default function Courses() {
                 <svg viewBox="0 0 100 100" className="w-full h-full">
                   <defs>
                     <pattern id="tools-grid" width="8" height="8" patternUnits="userSpaceOnUse">
-                      <path d="M 8 0 L 0 0 0 8" fill="none" stroke="currentColor" strokeWidth="0.3"/>
+                      <path d="M 8 0 L 0 0 0 8" fill="none" stroke="currentColor" strokeWidth="0.3" />
                     </pattern>
                   </defs>
                   <rect width="100" height="100" fill="url(#tools-grid)" />
@@ -436,11 +436,11 @@ export default function Courses() {
                 Revolutionary <span className="gradient-text">Trading Tools</span>
               </h2>
               <p className="text-xl text-gray-400 max-w-2xl mx-auto">
-                Get access to revolutionary founder-built tools that exist nowhere else in the trading world. 
-                These proprietary systems give you a 24-hour advantage over the market.
+                Get access to proprietary analytical tools that exist nowhere else in the trading world.
+                Only chance to access technology that gives you an analytical advantage in the market.
               </p>
             </div>
-            
+
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8 relative z-10">
               <div className="text-center p-8 bg-gradient-to-br from-green-500/10 to-emerald-500/10 rounded-xl border border-green-500/20 hover:border-green-500/40 transition-all duration-300">
                 <motion.div
@@ -450,19 +450,19 @@ export default function Courses() {
                 >
                   <Brain className="w-10 h-10 text-black" />
                 </motion.div>
-                <h3 className="text-2xl font-bold mb-4">Magical Formula</h3>
+                <h3 className="text-2xl font-bold mb-4">Structured Framework</h3>
                 <p className="text-gray-400 mb-6 leading-relaxed">
-                  Predict accurate entry points, stop-loss levels, and target prices 24 hours in advance with 99% accuracy. 
-                  This mathematical formula exists nowhere else in the trading world.
+                  Identify potential entry points, stop-loss levels, and target prices based on technical analysis.
+                  This mathematical model exists nowhere else in the trading world.
                 </p>
                 <div className="space-y-2 text-sm">
                   <div className="flex items-center justify-center space-x-2">
                     <TargetIcon className="w-4 h-4 text-green-400" />
-                    <span className="text-green-400">99% Accuracy Rate</span>
+                    <span className="text-green-400">High Probability Setups</span>
                   </div>
                   <div className="flex items-center justify-center space-x-2">
                     <Clock className="w-4 h-4 text-green-400" />
-                    <span className="text-green-400">24-Hour Advance Signals</span>
+                    <span className="text-green-400">Advance Market Analysis</span>
                   </div>
                   <div className="flex items-center justify-center space-x-2">
                     <TrendingUp className="w-4 h-4 text-green-400" />
@@ -470,7 +470,7 @@ export default function Courses() {
                   </div>
                 </div>
               </div>
-              
+
               <div className="text-center p-8 bg-gradient-to-br from-cyan-500/10 to-blue-500/10 rounded-xl border border-cyan-500/20 hover:border-cyan-500/40 transition-all duration-300">
                 <motion.div
                   animate={{ scale: [1, 1.1, 1] }}
@@ -479,9 +479,9 @@ export default function Courses() {
                 >
                   <Zap className="w-10 h-10 text-black" />
                 </motion.div>
-                <h3 className="text-2xl font-bold mb-4">Stock Scanner</h3>
+                <h3 className="text-2xl font-bold mb-4">Market Scanner</h3>
                 <p className="text-gray-400 mb-6 leading-relaxed">
-                  Identify stocks that will breakout or breakdown 24 hours before they move. 
+                  Identify stocks that show potential breakout or breakdown patterns.
                   Our founder-built scanner scans thousands of stocks in real-time.
                 </p>
                 <div className="space-y-2 text-sm">
@@ -518,7 +518,7 @@ export default function Courses() {
               Choose from multiple batch timings that fit your schedule. All sessions are available both online and offline.
             </p>
           </div>
-          
+
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-4xl mx-auto">
             <div className="glass-effect p-6 rounded-2xl border-2 border-cyan-500/30 text-center hover:glow-effect transition-all duration-300">
               <Calendar className="w-12 h-12 text-cyan-400 mx-auto mb-4" />
@@ -527,7 +527,7 @@ export default function Courses() {
               <div className="text-gray-400 text-sm">Monday to Friday</div>
               <div className="text-cyan-400 text-xs mt-2">Perfect for Students</div>
             </div>
-            
+
             <div className="glass-effect p-6 rounded-2xl border-2 border-green-500/30 text-center hover:glow-effect transition-all duration-300">
               <Calendar className="w-12 h-12 text-green-400 mx-auto mb-4" />
               <h3 className="text-xl font-bold mb-3">Weekday Evening</h3>
@@ -535,7 +535,7 @@ export default function Courses() {
               <div className="text-gray-400 text-sm">Monday to Friday</div>
               <div className="text-green-400 text-xs mt-2">Ideal for Working Professionals</div>
             </div>
-            
+
             <div className="glass-effect p-6 rounded-2xl border-2 border-purple-500/30 text-center hover:glow-effect transition-all duration-300">
               <Calendar className="w-12 h-12 text-purple-400 mx-auto mb-4" />
               <h3 className="text-xl font-bold mb-3">Weekend Batch</h3>
@@ -544,7 +544,7 @@ export default function Courses() {
               <div className="text-purple-400 text-xs mt-2">Extended Weekend Sessions</div>
             </div>
           </div>
-          
+
           <div className="text-center mt-8">
             <div className="inline-flex items-center space-x-2 bg-yellow-500/10 border border-yellow-500/20 rounded-full px-6 py-3">
               <Clock className="w-5 h-5 text-yellow-400" />
@@ -601,7 +601,7 @@ export default function Courses() {
           <h2 className="text-3xl font-bold text-center mb-12">
             Student <span className="gradient-text">Success Stories</span>
           </h2>
-          
+
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {course.testimonials.map((testimonial, index) => (
               <motion.div
@@ -649,18 +649,18 @@ export default function Courses() {
                 <span className="text-yellow-400 font-semibold text-lg">Limited Time Offer</span>
                 <Trophy className="w-8 h-8 text-yellow-400" />
               </div>
-              
+
               <h2 className="text-4xl sm:text-5xl font-bold mb-6">
                 Ready to <span className="gradient-text">Transform</span> Your Trading?
               </h2>
               <p className="text-xl text-gray-400 mb-8 max-w-3xl mx-auto">
-                Join 10,000+ successful traders who have already mastered the markets with our exclusive program. 
+                Join 10,000+ successful traders who have already mastered the markets with our exclusive program.
                 Get comprehensive access to revolutionary tools and comprehensive training.
               </p>
-              
+
               <div className="flex flex-col sm:flex-row gap-4 justify-center mb-8">
                 <StockButton onClick={() => window.location.href = '/contact'}>
-                  Enroll Now 
+                  Enroll Now
                 </StockButton>
                 <AnimatedButton className="flex items-center space-x-2 bg-transparent">
                   <Play className="w-5 h-5" />

@@ -124,12 +124,45 @@ const Footer = () => {
           </motion.div>
         </div>
 
+      </div>
+
+      {/* Compliance & Disclaimer Section */}
+      <div className="border-t border-cyan-500/10 bg-black/50">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 text-xs text-gray-500 leading-relaxed">
+            <div className="space-y-4">
+              <h4 className="text-gray-400 font-semibold mb-2">Disclaimer</h4>
+              <p>
+                Money Craft Trader is an educational platform. We do not provide investment advice, stock tips, or guaranteed returns. 
+                Trading involves risk. Past performance is not indicative of future results. All content is for educational purposes only.
+              </p>
+              <p>
+                We remain compliant with all regulations. We do not offer any "get rich quick" schemes or guaranteed income programs. 
+                All strategies discussed are theoretical examples for learning purposes.
+              </p>
+            </div>
+            
+            <div className="space-y-4">
+              <h4 className="text-gray-400 font-semibold mb-2">Communication Policy</h4>
+              <p>
+                WhatsApp is used only for student support, onboarding, and course communication. 
+                We do not send unsolicited trading tips or signals via WhatsApp.
+              </p>
+              <p>
+                By enrolling, you acknowledge that trading in financial markets involves a high degree of risk and you are solely responsible for your investment decisions.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-8">
         {/* Bottom Bar */}
         <motion.div
           initial={{ opacity: 0 }}
           whileInView={{ opacity: 1 }}
           transition={{ duration: 0.6, delay: 0.3 }}
-          className="border-t border-gray-800 mt-6 sm:mt-8 pt-6 sm:pt-8 flex flex-col sm:flex-row justify-between items-center space-y-4 sm:space-y-0"
+          className="border-t border-gray-800 pt-8 flex flex-col sm:flex-row justify-between items-center space-y-4 sm:space-y-0"
         >
           <p className="text-gray-400 text-sm text-center sm:text-left">
             © {currentYear} MoneyCraft. All rights reserved.
