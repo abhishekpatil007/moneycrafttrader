@@ -35,7 +35,7 @@ export default function Courses() {
         title: "Price Action Strategies",
         duration: "3 weeks",
         topics: ["Candlestick Patterns", "Support & Resistance Levels", "Chart Patterns", "Trend Analysis", "Price Movement Psychology"],
-        description: "Master the art of reading pure price action to identify high-probability trading opportunities and market reversals"
+        description: "Master the art of reading pure price action to identify high-Illustrative trading opportunities and market reversals"
       },
       {
         title: "Trading Setups",
@@ -53,7 +53,7 @@ export default function Courses() {
         title: "Volume Theory",
         duration: "3 weeks",
         topics: ["Volume Price Analysis", "Volume Patterns", "Accumulation & Distribution", "Volume Breakouts", "Smart Money Flow"],
-        description: "Decode volume patterns to identify smart money movements and confirm price action setups for high-probability opportunities"
+        description: "Decode volume patterns to identify smart money movements and confirm price action setups for high-Illustrative opportunities"
       }
     ],
     highlights: [
@@ -458,7 +458,7 @@ export default function Courses() {
                 <div className="space-y-2 text-sm">
                   <div className="flex items-center justify-center space-x-2">
                     <TargetIcon className="w-4 h-4 text-green-400" />
-                    <span className="text-green-400">High Probability Setups</span>
+                    <span className="text-green-400">High Illustrative Setups</span>
                   </div>
                   <div className="flex items-center justify-center space-x-2">
                     <Clock className="w-4 h-4 text-green-400" />

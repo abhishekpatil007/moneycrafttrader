@@ -32,7 +32,7 @@ export default function WhyUs() {
 
   const scannerStats = [
     { number: "10K+", label: "Stocks Scanned", icon: Search },
-    { number: "High", label: "Probability Setups", icon: Target },
+    { number: "High", label: "Illustrative Setups", icon: Target },
     { number: "24/7", label: "Real-time Monitoring", icon: Eye },
     { number: "50+", label: "Pattern Types", icon: Brain }
   ];
@@ -242,7 +242,7 @@ export default function WhyUs() {
                         >
                           <Star className="w-4 h-4 fill-current" />
                         </motion.div>
-                        <span className="text-sm font-medium">High Probability Setup</span>
+                        <span className="text-sm font-medium">High Illustrative Setup</span>
                       </div>
                     </div>
                   </div>
@@ -322,7 +322,7 @@ export default function WhyUs() {
                           viewport={{ once: true }}
                           className="flex justify-between items-center p-3 bg-black/30 rounded-lg border border-green-500/20"
                         >
-                          <span className="text-gray-400">Breakout Signals</span>
+                          <span className="text-gray-400">Pattern Observations</span>
                           <span className="text-green-400 font-bold">15</span>
                         </motion.div>
                         <motion.div
@@ -332,7 +332,7 @@ export default function WhyUs() {
                           viewport={{ once: true }}
                           className="flex justify-between items-center p-3 bg-black/30 rounded-lg border border-red-500/20"
                         >
-                          <span className="text-gray-400">Breakdown Signals</span>
+                          <span className="text-gray-400">Pattern Observations (Downside)</span>
                           <span className="text-red-400 font-bold">8</span>
                         </motion.div>
                       </div>
@@ -369,6 +369,12 @@ export default function WhyUs() {
                       </motion.div>
                       <span className="text-sm font-medium">24/7 Real-time Scanning</span>
                     </div>
+
+                    <div className="mt-6 text-center">
+                      <p className="text-[10px] text-gray-500 max-w-[90%] mx-auto">
+                        Scanner outputs are illustrative examples for educational purposes only. No trading signals or recommendations are provided.
+                      </p>
+                    </div>
                   </div>
                 </div>
               </motion.div>
@@ -394,7 +400,7 @@ export default function WhyUs() {
 
                 <div className="bg-yellow-500/10 border border-yellow-500/20 rounded-lg p-4 mb-6">
                   <p className="text-yellow-400 font-semibold text-sm">
-                    🚀 UNIQUE: The only scanner that identifies potential setups early!
+                    📊 UNIQUE: A proprietary scanner built for educational pattern analysis
                   </p>
                 </div>
 
@@ -422,12 +428,12 @@ export default function WhyUs() {
 
                 <div className="flex flex-col sm:flex-row gap-4">
                   <AnimatedButton className="flex items-center space-x-2" onClick={() => window.location.href = '/courses'}>
-                    <span>Access Tool</span>
+                    <span>View Tool Overview</span>
                     <ArrowRight className="w-4 h-4" />
                   </AnimatedButton>
                   <AnimatedButton className="flex items-center space-x-2 bg-transparent">
                     <Play className="w-4 h-4" />
-                    <span>See Results</span>
+                    <span>See Sample Analysis</span>
                   </AnimatedButton>
                 </div>
               </motion.div>
